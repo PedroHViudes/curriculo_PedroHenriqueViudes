@@ -54,12 +54,13 @@
             font-size: 2.5rem;
             font-weight: 700;
             margin-bottom: 10px;
+            letter-spacing: 0.05em;
         }
         
         .title {
-            font-size: 1.2rem;
-            font-weight: 300;
-            opacity: 0.9;
+            font-size: 1.3rem;
+            font-weight: 400;
+            opacity: 0.95;
         }
         
         .contact-info {
@@ -69,7 +70,7 @@
             gap: 30px;
             margin-top: 20px;
             background: rgba(255, 255, 255, 0.1);
-            padding: 20px;
+            padding: 15px 20px;
             border-radius: 15px;
         }
         
@@ -82,7 +83,7 @@
         .content {
             padding: 40px;
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: 1.2fr 0.8fr;
             gap: 40px;
         }
         
@@ -91,73 +92,84 @@
         }
         
         .section-title {
-            font-size: 1.5rem;
-            font-weight: 600;
+            font-size: 1.4rem;
+            font-weight: 700;
             color: #2c3e50;
             margin-bottom: 20px;
             padding-bottom: 10px;
             border-bottom: 3px solid #3498db;
+            letter-spacing: 0.03em;
         }
         
         .experience-item {
             margin-bottom: 20px;
-            padding: 15px;
+            padding: 20px;
             background: #f8f9fa;
             border-radius: 10px;
             border-left: 4px solid #3498db;
         }
         
         .company {
-            font-weight: 600;
+            font-weight: 700;
             color: #2c3e50;
+            font-size: 1.1rem;
         }
         
         .period {
-            color: #7f8c8d;
+            color: #3498db;
+            font-weight: 500;
             font-size: 0.9rem;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
         
         .skills-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: 1fr;
             gap: 15px;
         }
         
         .skill-category {
             background: #f8f9fa;
-            padding: 20px;
+            padding: 15px 20px;
             border-radius: 10px;
-            text-align: center;
         }
         
         .skill-title {
             font-weight: 600;
             color: #2c3e50;
-            margin-bottom: 15px;
-        }
-        
-        .skill-list {
-            list-style: none;
-        }
-        
-        .skill-list li {
-            padding: 8px 0;
+            margin-bottom: 10px;
             border-bottom: 1px solid #e9ecef;
+            padding-bottom: 5px;
+        }
+        
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        
+        .skill-tag {
+            background: #e2e8f0;
+            color: #334155;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 500;
         }
         
         .soft-skills {
             display: flex;
             flex-wrap: wrap;
-            gap: 10px;
+            gap: 8px;
         }
         
         .soft-skill {
             background: #3498db;
             color: white;
-            padding: 8px 15px;
+            padding: 6px 14px;
             border-radius: 20px;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
+            font-weight: 500;
         }
         
         .footer {
@@ -168,14 +180,9 @@
             font-size: 0.9rem;
         }
         
-        
         @media (max-width: 1024px) {
             .content {
                 gap: 30px;
-                padding: 30px;
-            }
-            
-            .header {
                 padding: 30px;
             }
         }
@@ -186,80 +193,16 @@
                 padding: 25px;
             }
             
-            .header {
-                padding: 25px 20px;
-            }
-            
-            .name {
-                font-size: 2rem;
-            }
-            
-            .contact-info {
-                gap: 15px;
-                padding: 15px;
-            }
-            
             .contact-item {
                 justify-content: center;
                 width: 100%;
             }
-            
-            .skills-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .soft-skills {
-                justify-content: center;
-            }
         }
         
-        @media (max-width: 480px) {
-            .poster-container {
-                margin: 10px;
-                border-radius: 15px;
-            }
-            
-            .header {
-                padding: 20px 15px;
-            }
-            
-            .profile-image {
-                width: 120px;
-                height: 120px;
-            }
-            
-            .name {
-                font-size: 1.8rem;
-            }
-            
-            .title {
-                font-size: 1rem;
-            }
-            
-            .content {
-                padding: 20px 15px;
-            }
-            
-            .section-title {
-                font-size: 1.3rem;
-            }
-            
-            .contact-item {
-                flex-direction: column;
-                text-align: center;
-                gap: 5px;
-            }
-            
-            .experience-item {
-                padding: 12px;
-            }
-        }
-        
-       
         @keyframes fadeInUp {
             from {
                 opacity: 0;
-                transform: translateY(30px);
+                transform: translateY(20px);
             }
             to {
                 opacity: 1;
@@ -268,203 +211,188 @@
         }
         
         .animate-fade-in {
-            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+            animation: fadeInUp 0.5s ease-out forwards;
         }
     </style>
 </head>
 <body>
     <div class="poster-container">
+        <!-- HEADER -->
         <div class="header">
             <div class="profile-image">
-                <img src="/imgph.jpg" onerror="this.style.display='none'" />
+                <img src="/curriculo_PedroHenriqueViudes/imgph.jpg" onerror="this.style.display='none'" />
             </div>
             <h1 class="name">PEDRO HENRIQUE VIUDES</h1>
-            <p class="title">Desenvolvedor Web • Designer • Especialista em TI</p>
+            <p class="title">Desenvolvedor Full-Stack • Especialista em Infraestrutura de TI & Redes</p>
             
             <div class="contact-info">
                 <div class="contact-item">
                     <span>📍</span>
-                    <span>Avenida Antônio Gentil N°1761, Anita Moreira - Jacarezinho PR</span>
+                    <span>Jacarezinho - PR</span>
                 </div>
                 <div class="contact-item">
                     <span>📧</span>
-                    <span><a href="mailto:pedrohenriqueviudes@gmail.com">pedrohenriqueviudes@gmail.com</a></span>
+                    <span><a href="mailto:pedrohenriqueviudes@gmail.com" class="hover:underline">pedrohenriqueviudes@gmail.com</a></span>
                 </div>
                 <div class="contact-item">
                     <span>📱</span>
-                    <span><a href="https://wa.me/5543984120051">43 98412-0051</a></span>
+                    <span><a href="https://wa.me/5543984120051" class="hover:underline">(43) 98412-0051</a></span>
                 </div>
             </div>
         </div>
 
+        <!-- CONTEÚDO PRINCIPAL -->
         <div class="content">
+            
+            <!-- COLUNA ESQUERDA: EXPERIÊNCIA -->
             <div class="left-column">
                 <div class="section animate-fade-in" style="animation-delay: 0.1s">
                     <h2 class="section-title">EXPERIÊNCIA PROFISSIONAL</h2>
                     
                     <div class="experience-item">
-                        <h3 class="company">Auge Mídias (2021-2023)</h3>
-                        <p class="period">Desenvolvedor Web & Designer</p>
-                        <p>Desenvolvimento de websites institucionais e cartões de visita digitais, utilizando tecnologias front-end para criar interfaces responsivas e implementando estratégias de marketing digital.</p>
+                        <h3 class="company">UENP (Universidade Estadual do Norte do Paraná)</h3>
+                        <p class="period">Agente Universitário - Especialista em TI | Atual</p>
+                        <p class="text-sm text-gray-600">Atuação no suporte técnico avançado de hardware e software, administração de infraestrutura de servidores locais e gerenciamento de ativos de rede, garantindo alta disponibilidade e segurança dos sistemas internos.</p>
                     </div>
 
                     <div class="experience-item">
-                        <h3 class="company">Uninter (2022-2023)</h3>
-                        <p class="period">Atendimento & Mídias Sociais</p>
-                        <p>Atendimento ao público, criação de conteúdo visual e gerenciamento de redes sociais para engajamento do público educacional.</p>
+                        <h3 class="company">Deusege LTDA</h3>
+                        <p class="period">Analista de Dados & Suporte Técnico | 2024 - 2025</p>
+                        <p class="text-sm text-gray-600">Centralização e análise de dados educacionais complexos utilizando Microsoft Power BI. Gestão, manutenção preventiva e suporte de infraestrutura crítica de redes para um complexo de 16 instituições de ensino.</p>
                     </div>
 
                     <div class="experience-item">
-                        <h3 class="company">UENP (2021-2023)</h3>
-                        <p class="period">Suporte Técnico - NTI</p>
-                        <p>Prestação de suporte técnico para comunidade de 600+ usuários, manutenção de equipamentos e infraestrutura de redes, diagnóstico e solução de problemas de hardware/software.</p>
+                        <h3 class="company">Dr Sell Informática</h3>
+                        <p class="period">Técnico em Hardware & Gestor de Marketing | 2024</p>
+                        <p class="text-sm text-gray-600">Diagnóstico avançado e reparos em nível de hardware (placas-mãe e dispositivos móveis). Responsável paralelo pela estratégia de marketing digital, design de criativos e prospecção de clientes.</p>
                     </div>
 
                     <div class="experience-item">
-                        <h3 class="company">Criativa - Comunicação Visual (2023)</h3>
-                        <p class="period">Designer Gráfico</p>
-                        <p>Criação de artes e materiais gráficos alinhados com identidade visual, atendimento ao cliente e levantamento de requisitos para projetos de design.</p>
+                        <h3 class="company">Criativa - Comunicação Visual</h3>
+                        <p class="period">Designer Gráfico | 2023</p>
+                        <p class="text-sm text-gray-600">Desenvolvimento de identidades visuais corporativas, fechamento de arquivos para impressão de grande formato e alinhamento de requisitos visuais técnicos diretamente com o cliente.</p>
                     </div>
 
                     <div class="experience-item">
-                        <h3 class="company">Dr Sell Informática (2024)</h3>
-                        <p class="period">Técnico & Marketing</p>
-                        <p>Reparos em dispositivos móveis, gerenciamento de marketing e atendimento direto ao público.</p>
-                    </div>
-
-                    <div class="experience-item">
-                        <h3 class="company">Deusege LTDA (2024-2025)</h3>
-                        <p class="period">Analista de Dados & Suporte</p>
-                        <p>Análise de dados educacionais com Power BI, suporte técnico à infraestrutura de redes de 16 escolas.</p>
-                    </div>
-
-                    <div class="experience-item">
-                        <h3 class="company">UENP - Agente Universitário</h3>
-                        <p class="period">Especialista em TI</p>
-                        <p>Suporte técnico especializado, manutenção e configuração de infraestrutura de redes e servidores.</p>
+                        <h3 class="company">Auge Mídias / Uninter</h3>
+                        <p class="period">Desenvolvedor Web & Social Media | 2021 - 2023</p>
+                        <p class="text-sm text-gray-600">Criação de websites institucionais responsivos, cartões de visita digitais interativos e gerenciamento focado em tráfego e engajamento orgânico/pago para redes sociais.</p>
                     </div>
                 </div>
             </div>
 
+            <!-- COLUNA DIREITA: SKILLS E EDUCAÇÃO -->
             <div class="right-column">
+                
+                <!-- COMPETÊNCIAS TÉCNICAS -->
                 <div class="section animate-fade-in" style="animation-delay: 0.2s">
                     <h2 class="section-title">COMPETÊNCIAS TÉCNICAS</h2>
                     <div class="skills-grid">
+                        
                         <div class="skill-category">
-                            <h3 class="skill-title">Desenvolvimento Web</h3>
-                            <ul class="skill-list">
-                                <li>HTML</li>
-                                <li>CSS</li>
-                                <li>JavaScript</li>
-                                <li>Python</li>
-                            </ul>
+                            <h3 class="skill-title">Desenvolvimento Full-Stack</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">NestJS</span>
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">JavaScript / TS</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">HTML5 / CSS3</span>
+                            </div>
                         </div>
 
                         <div class="skill-category">
-                            <h3 class="skill-title">Design</h3>
-                            <ul class="skill-list">
-                                <li>Adobe Photoshop</li>
-                                <li>Adobe Illustrator</li>
-                                <li>Figma</li>
-                            </ul>
+                            <h3 class="skill-title">Infraestrutura & Redes</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Proxmox VE</span>
+                                <span class="skill-tag">Virtualização</span>
+                                <span class="skill-tag">Ubuntu Server</span>
+                                <span class="skill-tag">Redes TCP/IP</span>
+                                <span class="skill-tag">Sistemas NVR/Intelbras</span>
+                            </div>
                         </div>
 
                         <div class="skill-category">
-                            <h3 class="skill-title">Análise de Dados</h3>
-                            <ul class="skill-list">
-                                <li>Microsoft Power BI</li>
-                                <li>Excel Avançado</li>
-                            </ul>
+                            <h3 class="skill-title">Bancos de Dados & BI</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">Power BI</span>
+                                <span class="skill-tag">Excel Avançado</span>
+                            </div>
                         </div>
 
                         <div class="skill-category">
-                            <h3 class="skill-title">Redes & Infraestrutura</h3>
-                            <ul class="skill-list">
-                                <li>TCP/IP</li>
-                                <li>Windows Server</li>
-                                <li>Linux</li>
-                                <li>Hardware</li>
-                            </ul>
+                            <h3 class="skill-title">Design & Multimídia</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Photoshop</span>
+                                <span class="skill-tag">Illustrator</span>
+                                <span class="skill-tag">Figma</span>
+                                <span class="skill-tag">Edição de Vídeo</span>
+                            </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- COMPETÊNCIAS INTERPESSOAIS -->
                 <div class="section animate-fade-in" style="animation-delay: 0.3s">
-                    <h2 class="section-title">COMPETÊNCIAS INTERPESSOAIS</h2>
+                    <h2 class="section-title">SOFT SKILLS</h2>
                     <div class="soft-skills">
-                        <span class="soft-skill">Comunicação Clara</span>
-                        <span class="soft-skill">Trabalho em Equipe</span>
                         <span class="soft-skill">Resolução de Problemas</span>
+                        <span class="soft-skill">Autonomia</span>
+                        <span class="soft-skill">Comunicação Técnica Clara</span>
+                        <span class="soft-skill">Trabalho em Equipe</span>
                         <span class="soft-skill">Proatividade</span>
-                        <span class="soft-skill">Gestão de Tempo</span>
-                        <span class="soft-skill">Colaboração</span>
-                        <span class="soft-skill">Iniciativa</span>
                     </div>
                 </div>
 
+                <!-- FORMAÇÃO ACADÊMICA -->
                 <div class="section animate-fade-in" style="animation-delay: 0.4s">
                     <h2 class="section-title">FORMAÇÃO ACADÊMICA</h2>
-                    <div class="experience-item">
-                        <h3 class="company">Colegio Estadual Luiz Setti</h3>
-                        <p class="period">Tecnologia da Informação</p>
-                        <p>Formação técnica e desenvolvimento de interfaces web</p>
+                    
+                    <div class="experience-item !p-4 !mb-3">
+                        <h3 class="company text-base">Graduação em Sistemas para Internet</h3>
+                        <p class="period !mb-0 text-xs">Instituto Federal do Paraná (IFPR)</p>
                     </div>
-                    <div class="experience-item">
-                        <h3 class="company">Instituto Federal do Paraná</h3>
-                        <p class="period">Sistemas para Internet </p>
-                        <p>Curso superior em andamento, sobre sistema para internet, conceitos e especialização</p>
+                    
+                    <div class="experience-item !p-4 !mb-3">
+                        <h3 class="company text-base">Técnico em Tecnologia da Informação</h3>
+                        <p class="period !mb-0 text-xs">Colégio Estadual Luiz Setti</p>
                     </div>
                 </div>
+                
             </div>
         </div>
 
+        <!-- FOOTER -->
         <div class="footer">
-            <p>Disponível para oportunidades profissionais</p>
+            <p>Focado em criar soluções eficientes de software e infraestrutura robusta.</p>
         </div>
     </div>
 
+    <!-- SCRIPTS DE ANIMAÇÃO -->
     <script>
-      
         document.addEventListener('DOMContentLoaded', function() {
             const animatedElements = document.querySelectorAll('.animate-fade-in');
-            
             animatedElements.forEach((element, index) => {
-                element.style.opacity = '0';
                 setTimeout(() => {
-                    element.style.animation = `fadeInUp 0.6s ease-out ${index * 0.1}s forwards`;
-                }, 100);
+                    element.style.animation = `fadeInUp 0.5s ease-out forwards`;
+                }, index * 150);
             });
-            
             
             const experienceItems = document.querySelectorAll('.experience-item');
             experienceItems.forEach(item => {
+                item.style.transition = 'all 0.25s ease';
                 item.addEventListener('mouseenter', () => {
-                    item.style.transform = 'translateY(-5px)';
-                    item.style.boxShadow = '0 10px 25px -5px rgba(0, 0, 0, 0.1)';
-                    item.style.transition = 'all 0.3s ease';
+                    item.style.transform = 'translateY(-3px)';
+                    item.style.boxShadow = '0 8px 20px -5px rgba(0, 0, 0, 0.08)';
                 });
-                
                 item.addEventListener('mouseleave', () => {
                     item.style.transform = 'translateY(0)';
                     item.style.boxShadow = 'none';
                 });
             });
-            
-           
-            function handleResize() {
-                const poster = document.querySelector('.poster-container');
-                if (window.innerWidth < 768) {
-                    poster.style.margin = '10px';
-                } else {
-                    poster.style.margin = '0 auto';
-                }
-            }
-            
-            window.addEventListener('resize', handleResize);
-            handleResize(); 
         });
     </script>
 </body>
 </html>
-
-
